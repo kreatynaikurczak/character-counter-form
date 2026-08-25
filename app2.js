@@ -7,7 +7,6 @@ function updateRemainingChars() {
 
     let remainChars = maxLenght - currentInputLenght;
 
-    console.log(remainChars);
     remainingCharsElement.textContent = remainChars;
 }
 
