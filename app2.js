@@ -1,13 +1,13 @@
-let inputElement = document.getElementById('productName');
-let remainingCharsElement = document.getElementById('remaining-chars');
+const inputElement = document.getElementById('productName');
+const remainingCharsElement = document.getElementById('remaining-chars');
 
 function updateRemainingChars() {
-    let maxLenght = inputElement.maxLength;
-    let currentInputLenght = inputElement.value.length;
+    const maxLenght = inputElement.maxLength;
+    const currentInputLenght = inputElement.value.length;
+    // currentInputLenght = 2;
 
-    let remainChars = maxLenght - currentInputLenght;
+    const remainChars = maxLenght - currentInputLenght;
 
     remainingCharsElement.textContent = remainChars;
 }
-
 inputElement.addEventListener("input", updateRemainingChars);
